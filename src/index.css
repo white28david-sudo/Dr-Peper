@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-dp-maroon: #711F25; /* Deep Maroon */
+  --color-dp-cream: #F5F5DC; /* Cream */
+  --color-dp-red: #D32F2F; /* Vibrant CTAs */
+  --color-dp-black: #111111;
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+  --font-display: "Anton", sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-dp-cream);
+  color: var(--color-dp-black);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .font-serif {
+  font-family: var(--font-serif);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Hide scrollbar for Flavor Explorer */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
