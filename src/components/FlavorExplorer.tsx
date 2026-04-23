@@ -28,10 +28,10 @@ export default function FlavorExplorer({ onPrefChange }: Props) {
           </h3>
         </div>
         <div className="hidden md:flex gap-4">
-          <button className="w-12 h-12 rounded-full border border-dp-black flex items-center justify-center hover:bg-dp-black hover:text-dp-cream transition-colors">
+          <button className="w-12 h-12 rounded-none border-2 border-dp-black flex items-center justify-center hover:bg-dp-black hover:text-dp-cream hover:translate-x-1 hover:translate-y-1 shadow-[4px_4px_0px_0px_#111111] transition-all">
             <ArrowLeft size={20} />
           </button>
-          <button className="w-12 h-12 rounded-full border border-dp-black flex items-center justify-center hover:bg-dp-black hover:text-dp-cream transition-colors">
+          <button className="w-12 h-12 rounded-none border-2 border-dp-black flex items-center justify-center hover:bg-dp-black hover:text-dp-cream hover:translate-x-1 hover:translate-y-1 shadow-[4px_4px_0px_0px_#111111] transition-all">
             <ArrowRight size={20} />
           </button>
         </div>
@@ -48,7 +48,7 @@ export default function FlavorExplorer({ onPrefChange }: Props) {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.6, delay: i * 0.1 }}
-            className="group relative w-[300px] md:w-[400px] aspect-[3/4] rounded-2xl overflow-hidden cursor-pointer"
+            className="group relative w-[300px] md:w-[400px] aspect-[3/4] rounded-none overflow-hidden cursor-pointer shadow-[10px_10px_0px_0px_#111111] border-2 border-dp-black"
             onClick={() => {
               if (flavor.name === 'Zero Sugar' || flavor.name === 'Original') {
                 onPrefChange(flavor.name as 'Original' | 'Zero Sugar');
@@ -75,7 +75,7 @@ export default function FlavorExplorer({ onPrefChange }: Props) {
                   {flavor.tags.map(tag => (
                     <span 
                       key={tag} 
-                      className="text-[10px] font-sans font-bold uppercase tracking-wider text-white px-3 py-1 border border-white/30 rounded-full backdrop-blur-sm"
+                      className="text-[10px] font-sans font-bold uppercase tracking-wider text-white px-3 py-1 border-2 border-white/30 rounded-none backdrop-blur-sm"
                     >
                       {tag}
                     </span>

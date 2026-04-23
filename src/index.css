@@ -4,11 +4,11 @@
 @theme {
   --color-dp-maroon: #711F25; /* Deep Maroon */
   --color-dp-cream: #F5F5DC; /* Cream */
-  --color-dp-red: #D32F2F; /* Vibrant CTAs */
+  --color-dp-red: #E31837; /* Vibrant CTAs */
   --color-dp-black: #111111;
   --font-serif: "Playfair Display", serif;
   --font-sans: "Inter", sans-serif;
-  --font-display: "Anton", sans-serif;
+  --font-display: "Playfair Display", serif;
 }
 
 body {

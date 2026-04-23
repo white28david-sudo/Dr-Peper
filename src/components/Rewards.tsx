@@ -22,7 +22,7 @@ export default function Rewards() {
       
       <div className="container mx-auto px-6 relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
         <div>
-          <div className="inline-flex items-center gap-2 bg-white/10 text-dp-cream px-4 py-2 rounded-full font-sans text-xs font-bold uppercase tracking-widest mb-8 border border-white/20">
+          <div className="inline-flex items-center gap-2 bg-white/10 text-dp-cream px-4 py-2 rounded-none font-sans text-xs font-bold uppercase tracking-widest mb-8 border border-white/20">
             <Sparkles size={14} /> Pepper Perks
           </div>
           <h2 className="font-display text-6xl md:text-8xl uppercase text-dp-cream mb-6 drop-shadow-md">
@@ -33,7 +33,7 @@ export default function Rewards() {
           </p>
         </div>
 
-        <div className="bg-[#F5F5DC] rounded-[2rem] p-10 md:p-14 shadow-2xl relative shadow-black/20">
+        <div className="bg-[#F5F5DC] rounded-none border-4 border-dp-black p-10 md:p-14 shadow-[20px_20px_0px_0px_#111111] relative">
           {step === 3 ? (
             <motion.div 
               initial={{ opacity: 0, scale: 0.9 }}
@@ -50,8 +50,8 @@ export default function Rewards() {
             <form onSubmit={handleSubmit} className="relative">
               <div className="mb-8">
                 <div className="flex gap-2 mb-6">
-                  <div className={`h-2 flex-1 rounded-full ${step >= 1 ? 'bg-dp-maroon' : 'bg-gray-200'}`} />
-                  <div className={`h-2 flex-1 rounded-full transition-colors ${step >= 2 ? 'bg-dp-maroon' : 'bg-gray-200'}`} />
+                  <div className={`h-2 flex-1 rounded-none ${step >= 1 ? 'bg-dp-maroon' : 'bg-gray-200'}`} />
+                  <div className={`h-2 flex-1 rounded-none transition-colors ${step >= 2 ? 'bg-dp-maroon' : 'bg-gray-200'}`} />
                 </div>
                 {step === 1 ? (
                   <motion.div initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }}>
@@ -61,7 +61,7 @@ export default function Rewards() {
                       required
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
-                      className="w-full bg-white border border-gray-300 rounded-xl px-6 py-4 font-sans text-lg focus:outline-none focus:border-dp-maroon focus:ring-1 focus:ring-dp-maroon transition-all"
+                      className="w-full bg-white border-2 border-dp-black rounded-none px-6 py-4 font-sans text-lg focus:outline-none focus:border-dp-red focus:ring-none transition-all shadow-[4px_4px_0px_0px_#111111]"
                       placeholder="drpepperfan@example.com"
                     />
                   </motion.div>
@@ -71,7 +71,7 @@ export default function Rewards() {
                     <input 
                       type="text" 
                       required
-                      className="w-full bg-white border border-gray-300 rounded-xl px-6 py-4 font-sans text-lg focus:outline-none focus:border-dp-maroon focus:ring-1 focus:ring-dp-maroon transition-all"
+                      className="w-full bg-white border-2 border-dp-black rounded-none px-6 py-4 font-sans text-lg focus:outline-none focus:border-dp-red focus:ring-none transition-all shadow-[4px_4px_0px_0px_#111111]"
                       placeholder="First Name"
                     />
                   </motion.div>
@@ -80,7 +80,7 @@ export default function Rewards() {
               
               <button 
                 type="submit"
-                className="w-full justify-between bg-dp-red hover:bg-[#b71c1c] text-white font-sans font-bold uppercase tracking-widest py-5 px-8 rounded-xl transition-all flex items-center group"
+                className="w-full justify-between mt-6 bg-dp-red hover:translate-x-1 hover:translate-y-1 text-white font-sans font-bold uppercase tracking-widest py-5 px-8 rounded-none shadow-[4px_4px_0px_0px_#111111] transition-all flex items-center group"
               >
                 {step === 1 ? 'Continue' : 'Join Now'}
                 <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />

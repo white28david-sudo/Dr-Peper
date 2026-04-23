@@ -59,7 +59,7 @@ export default function Hero({ preferredFlavor }: HeroProps) {
             transition={{ duration: 0.8, delay: 0.4 }}
             className="flex items-center gap-4"
           >
-            <button className="bg-dp-red hover:bg-[#b71c1c] text-white font-sans font-semibold uppercase tracking-wider text-sm py-4 px-8 rounded-full transition-colors flex items-center gap-2 group">
+            <button className="bg-dp-red hover:translate-x-1 hover:translate-y-1 text-white font-sans font-semibold uppercase tracking-wider text-sm py-4 px-8 rounded-none shadow-[4px_4px_0px_0px_#F5F5DC] transition-all flex items-center gap-2 group">
               Find a Cold One
               <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
             </button>
@@ -72,7 +72,7 @@ export default function Hero({ preferredFlavor }: HeroProps) {
             initial={{ opacity: 0, scale: 0.8, rotate: -5 }}
             animate={{ opacity: 1, scale: 1, rotate: 0 }}
             transition={{ duration: 1.2, type: 'spring', bounce: 0.4 }}
-            className="relative z-10 w-full max-w-[400px] aspect-[3/4] rounded-3xl overflow-hidden shadow-2xl"
+            className="relative z-10 w-full max-w-[400px] aspect-[3/4] rounded-none overflow-hidden shadow-[20px_20px_0px_0px_rgba(0,0,0,0.5)] border-4 border-dp-cream"
            >
              <img 
                src={isZero 

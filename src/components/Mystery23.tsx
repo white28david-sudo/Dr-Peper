@@ -22,7 +22,7 @@ export default function Mystery23() {
       
       <div className="relative z-10 container mx-auto px-6 text-center">
         <motion.div style={{ y: yText }} className="max-w-3xl mx-auto">
-          <h2 className="font-display text-[15vw] md:text-[8rem] leading-[0.8] uppercase tracking-tighter text-transparent bg-clip-text bg-gradient-to-b from-white to-[#711F25] mb-8">
+          <h2 className="font-serif font-black text-[15vw] md:text-[8rem] leading-[0.8] uppercase tracking-tighter text-transparent bg-clip-text bg-gradient-to-b from-white to-[#711F25] mb-8">
             The 23 <br/> Mystery.
           </h2>
           <p className="font-sans text-lg md:text-2xl font-light tracking-wide opacity-80 leading-relaxed mb-12">
@@ -37,6 +37,10 @@ export default function Mystery23() {
       {/* Scroll-triggered floating numerals for the "23" */}
       <FloatingNumeral num="2" x="-20vw" y="-10vh" progress={scrollYProgress} delay={0} />
       <FloatingNumeral num="3" x="20vw" y="10vh" progress={scrollYProgress} delay={0.2} />
+      
+      {/* Decorative Grid Lines */}
+      <div className="absolute top-0 left-10 w-px h-full bg-[#F5F5DC]/10 pointer-events-none"></div>
+      <div className="absolute top-0 right-10 w-px h-full bg-[#F5F5DC]/10 pointer-events-none"></div>
     </section>
   );
 }

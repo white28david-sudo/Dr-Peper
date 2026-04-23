@@ -35,16 +35,16 @@ export default function Locator() {
           </p>
         </div>
 
-        <div className="bg-white/5 backdrop-blur-xl border border-white/10 rounded-3xl p-8 md:p-12">
+        <div className="bg-dp-black/50 backdrop-blur-xl border-4 border-dp-red rounded-none p-8 md:p-12 shadow-[20px_20px_0px_0px_rgba(227,24,55,0.2)]">
           <div className="flex flex-col md:flex-row gap-4 mb-8">
             <input 
               type="text" 
               placeholder="Enter Zip Code or City" 
-              className="flex-1 bg-black/50 border border-white/20 rounded-xl px-6 py-4 font-sans text-white placeholder-gray-500 focus:outline-none focus:border-dp-red transition-colors"
+              className="flex-1 bg-black/50 border-2 border-white/20 rounded-none px-6 py-4 font-sans text-white placeholder-gray-500 focus:outline-none focus:border-dp-red transition-colors"
             />
             <button 
               onClick={handleLocate}
-              className="bg-dp-red hover:bg-[#b71c1c] text-white font-sans font-bold uppercase tracking-wider px-8 py-4 rounded-xl transition-colors flex items-center justify-center gap-2 min-w-[200px]"
+              className="bg-dp-red hover:translate-x-1 hover:translate-y-1 text-white font-sans font-bold uppercase tracking-wider px-8 py-4 rounded-none shadow-[4px_4px_0px_0px_#F5F5DC] transition-all flex items-center justify-center gap-2 min-w-[200px]"
             >
               {isLocating ? (
                 <motion.div animate={{ rotate: 360 }} transition={{ repeat: Infinity, duration: 1, ease: 'linear' }}>
@@ -73,7 +73,7 @@ export default function Locator() {
                     animate={{ opacity: 1, x: 0 }}
                     transition={{ delay: i * 0.1 }}
                     key={store.name} 
-                    className="flex items-center justify-between p-6 bg-white/5 hover:bg-white/10 border border-white/5 rounded-2xl transition-colors cursor-pointer"
+                    className="flex items-center justify-between p-6 bg-white/5 hover:bg-white/10 border-2 border-white/10 rounded-none transition-colors cursor-pointer shadow-[4px_4px_0px_0px_transparent] hover:shadow-[4px_4px_0px_0px_#E31837]"
                   >
                     <div>
                       <h4 className="font-sans font-bold text-xl mb-1">{store.name}</h4>
@@ -81,7 +81,7 @@ export default function Locator() {
                     </div>
                     <div className="text-right">
                       <span className="block font-display text-2xl text-dp-red mb-1">{store.distance}</span>
-                      <span className={`font-sans text-xs font-bold uppercase tracking-wider px-2 py-1 rounded-full ${store.stock === 'In Stock' ? 'bg-green-500/20 text-green-400' : 'bg-orange-500/20 text-orange-400'}`}>
+                      <span className={`font-sans text-xs font-bold uppercase tracking-wider px-2 py-1 rounded-none border ${store.stock === 'In Stock' ? 'bg-green-500/20 text-green-400 border-green-500' : 'bg-orange-500/20 text-orange-400 border-orange-500'}`}>
                         {store.stock}
                       </span>
                     </div>

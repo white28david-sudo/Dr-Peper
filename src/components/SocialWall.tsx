@@ -29,7 +29,7 @@ export default function SocialWall() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.1 }}
-              className="group relative aspect-square rounded-2xl overflow-hidden cursor-pointer bg-black/5"
+              className="group relative aspect-square rounded-none border-4 border-dp-maroon shadow-[8px_8px_0px_0px_#111111] overflow-hidden cursor-pointer bg-black/5 hover:-translate-y-1 hover:-translate-x-1 hover:shadow-[12px_12px_0px_0px_#111111] transition-all"
             >
               <img 
                 src={post.image} 
@@ -39,7 +39,7 @@ export default function SocialWall() {
               />
               <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-center items-center text-white">
                 <ExternalLink size={32} className="mb-2 opacity-80" />
-                <span className="font-sans font-bold text-sm bg-dp-red px-3 py-1 rounded-full uppercase tracking-wider">
+                <span className="font-sans font-bold text-sm bg-dp-red px-3 py-1 rounded-none uppercase tracking-wider">
                   Shop Post
                 </span>
                 <span className="absolute bottom-4 left-4 font-sans text-xs opacity-70">

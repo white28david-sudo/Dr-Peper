@@ -13,7 +13,7 @@ export default function ShopPDP() {
       <div className="container mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-start">
         
         {/* Product Imagery */}
-        <div className="sticky top-24 bg-[#F5F5DC] rounded-[2rem] p-12 aspect-square flex items-center justify-center">
+        <div className="sticky top-24 bg-[#F5F5DC] rounded-none p-12 aspect-square flex items-center justify-center shadow-[10px_10px_0px_0px_rgba(0,0,0,0.1)] border-2 border-dp-maroon/10">
           <motion.img 
             initial={{ y: 20, opacity: 0 }}
             whileInView={{ y: 0, opacity: 1 }}
@@ -28,15 +28,15 @@ export default function ShopPDP() {
         {/* Product Details */}
         <div className="pt-8">
           <div className="flex gap-2 mb-6">
-            <span className="text-xs font-sans font-bold uppercase tracking-wider bg-dp-maroon text-white px-3 py-1 rounded-full">
+            <span className="text-xs font-sans font-bold uppercase tracking-wider bg-dp-maroon text-white px-3 py-1 rounded-none">
               Bestseller
             </span>
-            <span className="text-xs font-sans font-bold uppercase tracking-wider border border-dp-maroon text-dp-maroon px-3 py-1 rounded-full">
+            <span className="text-xs font-sans font-bold uppercase tracking-wider border-2 border-dp-maroon text-dp-maroon px-3 py-1 rounded-none">
               Classic Collection
             </span>
           </div>
 
-          <h2 className="font-display text-5xl md:text-7xl uppercase mb-4 text-dp-black">
+          <h2 className="font-serif font-black tracking-tighter text-5xl md:text-7xl uppercase mb-4 text-dp-black">
             Original <span className="text-dp-red">Dr Pepper</span>
           </h2>
           
@@ -52,9 +52,9 @@ export default function ShopPDP() {
                 <button 
                   key={size}
                   onClick={() => setSelectedSize(size)}
-                  className={`px-6 py-3 rounded-xl border-2 font-display text-xl uppercase transition-colors ${
+                  className={`px-6 py-3 rounded-none border-2 font-display text-xl uppercase transition-colors ${
                     selectedSize === size 
-                    ? 'border-dp-maroon bg-dp-maroon text-white' 
+                    ? 'border-dp-maroon bg-dp-maroon text-white shadow-[4px_4px_0px_0px_#111111]' 
                     : 'border-gray-200 text-gray-600 hover:border-dp-maroon'
                   }`}
                 >
@@ -117,11 +117,11 @@ export default function ShopPDP() {
                   exit={{ opacity: 0, y: -10 }}
                   className="flex gap-4"
                 >
-                  <div className="bg-[#F5F5DC] p-6 rounded-2xl flex-1 border border-dp-maroon/10">
+                  <div className="bg-[#F5F5DC] p-6 rounded-none flex-1 border-2 border-dp-maroon/10 shadow-[4px_4px_0px_0px_#711F25]">
                     <strong className="block font-serif text-xl mb-2 text-dp-maroon">Brisket BBQ</strong>
                     <p className="text-sm font-sans text-gray-600">The smoky fat of a good brisket is cut perfectly by the 23 flavors.</p>
                   </div>
-                  <div className="bg-[#F5F5DC] p-6 rounded-2xl flex-1 border border-dp-maroon/10">
+                  <div className="bg-[#F5F5DC] p-6 rounded-none flex-1 border-2 border-dp-maroon/10 shadow-[4px_4px_0px_0px_#711F25]">
                     <strong className="block font-serif text-xl mb-2 text-dp-maroon">Salty Pretzels</strong>
                     <p className="text-sm font-sans text-gray-600">Sweet and salty classic combination for afternoon snacking.</p>
                   </div>
@@ -132,11 +132,11 @@ export default function ShopPDP() {
 
           {/* Actions */}
           <div className="flex flex-col sm:flex-row gap-4">
-            <button className="flex-1 bg-dp-black hover:bg-gray-800 text-white font-sans font-bold uppercase tracking-wider py-5 rounded-full transition-colors flex items-center justify-center gap-2">
+            <button className="flex-1 bg-dp-black hover:translate-y-1 hover:translate-x-1 text-white font-sans font-bold uppercase tracking-wider py-5 rounded-none shadow-[4px_4px_0px_0px_#711F25] transition-all flex items-center justify-center gap-2">
               <ShoppingBag size={20} />
               Buy Now
             </button>
-            <button className="flex-1 bg-dp-red hover:bg-[#b71c1c] text-white font-sans font-bold uppercase tracking-wider py-5 rounded-full transition-colors flex items-center justify-center gap-2">
+            <button className="flex-1 bg-dp-red hover:translate-y-1 hover:translate-x-1 text-white font-sans font-bold uppercase tracking-wider py-5 rounded-none shadow-[4px_4px_0px_0px_#711F25] transition-all flex items-center justify-center gap-2">
               <MapPin size={20} />
               Find in Store
             </button>

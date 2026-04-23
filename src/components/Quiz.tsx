@@ -62,7 +62,7 @@ export default function Quiz() {
               </p>
               <button 
                 onClick={() => setStep(0)}
-                className="bg-dp-cream text-dp-maroon hover:bg-white font-sans font-bold uppercase tracking-widest px-10 py-5 rounded-full transition-all hover:scale-105"
+                className="bg-dp-cream text-dp-maroon hover:bg-white font-sans font-bold uppercase tracking-widest px-10 py-5 rounded-none shadow-[8px_8px_0px_0px_#111111] hover:translate-x-1 hover:translate-y-1 transition-all"
               >
                 Start the Quiz
               </button>
@@ -88,7 +88,7 @@ export default function Quiz() {
                   <button 
                     key={opt}
                     onClick={() => handleAnswer(opt)}
-                    className="p-6 border-2 border-dp-cream/20 hover:border-dp-cream rounded-2xl font-sans text-lg font-medium transition-colors bg-black/10 hover:bg-black/20"
+                    className="p-6 border-2 border-dp-cream/20 hover:border-dp-cream rounded-none shadow-[4px_4px_0px_0px_transparent] hover:shadow-[4px_4px_0px_0px_#F5F5DC] hover:-translate-y-1 hover:-translate-x-1 font-sans text-lg font-medium transition-all bg-black/10 hover:bg-black/20"
                   >
                     {opt}
                   </button>
@@ -102,17 +102,17 @@ export default function Quiz() {
               key="result"
               initial={{ opacity: 0, scale: 0.9 }}
               animate={{ opacity: 1, scale: 1 }}
-              className="py-12 bg-[#F5F5DC] text-dp-black rounded-[3rem] p-8 md:p-16 shadow-2xl relative overflow-hidden"
+              className="py-12 bg-[#F5F5DC] text-dp-black rounded-none border-4 border-dp-black p-8 md:p-16 shadow-[20px_20px_0px_0px_rgba(0,0,0,0.8)] relative overflow-hidden"
             >
               <div className="relative z-10">
                 <h4 className="font-sans font-bold uppercase tracking-widest text-dp-red mb-4 text-sm">Your Perfect Match</h4>
                 <h3 className="font-display text-6xl uppercase mb-6">{getResult().name}</h3>
                 <p className="font-sans text-lg text-gray-700 mb-8 max-w-md mx-auto">{getResult().description}</p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                  <button className="bg-dp-maroon text-white font-sans font-bold uppercase tracking-widest px-8 py-4 rounded-full hover:bg-dp-black transition-colors">
+                  <button className="bg-dp-maroon text-white font-sans font-bold uppercase tracking-widest px-8 py-4 rounded-none shadow-[4px_4px_0px_0px_#111111] hover:translate-y-1 hover:translate-x-1 hover:shadow-none transition-all">
                     Buy Now
                   </button>
-                  <button onClick={reset} className="font-sans font-bold uppercase tracking-widest px-8 py-4 rounded-full text-gray-500 hover:bg-gray-100 transition-colors">
+                  <button onClick={reset} className="font-sans font-bold border-2 border-gray-400 uppercase tracking-widest px-8 py-4 rounded-none text-gray-500 hover:bg-gray-100 transition-colors">
                     Retake Quiz
                   </button>
                 </div>
